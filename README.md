@@ -20,12 +20,13 @@
 
 ## Установка
 
-``` bash
+```bash
 git clone https://github.com/eqpatu/cloud-mailru-downloader.git
 cd cloud-mailru-downloader
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
-pip install -r requirements.txt ```
+pip install -r requirements.txt
+```
 
 ## Использование
 
